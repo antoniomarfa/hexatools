@@ -8,7 +8,6 @@ import (
 )
 
 // CORSMiddleware configura CORS en la API
-/*
 func CORSMiddleware() gin.HandlerFunc {
 	return cors.New(cors.Config{
 		AllowOrigins:     []string{"*"}, // En producción, restringe los dominios permitidos
@@ -19,9 +18,9 @@ func CORSMiddleware() gin.HandlerFunc {
 		MaxAge:           12 * time.Hour,
 	})
 }
-*/
 
 // CORSMiddleware configura CORS en la API
+/*
 func CORSMiddleware() gin.HandlerFunc {
 	return cors.New(cors.Config{
 		// Permite cualquier origen de forma dinámica respondiendo con el origen que hace la solicitud (compatible con AllowCredentials)
@@ -35,3 +34,4 @@ func CORSMiddleware() gin.HandlerFunc {
 		MaxAge:           12 * time.Hour,
 	})
 }
+*/
